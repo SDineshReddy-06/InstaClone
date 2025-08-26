@@ -47,7 +47,7 @@ export default function Profile() {
   }
 
   console.log(data)
-  useEffect(getData,[id])
+  useEffect(getData)
 
 
 
